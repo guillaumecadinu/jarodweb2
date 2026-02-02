@@ -1,0 +1,25 @@
+project_id = "vtscjywqstpwnuxwoyhy"
+
+[functions.send-contact-email]
+verify_jwt = false
+
+[functions.send-invoice-email]
+verify_jwt = false
+
+[functions.delete-account]
+verify_jwt = false
+
+[functions.invite-member]
+verify_jwt = false
+
+[functions.send-desktop-reminder]
+verify_jwt = false
+
+[functions.send-lead-followup]
+verify_jwt = false
+
+[functions.get-analytics-summary]
+verify_jwt = false
+
+[functions.mark-lead-converted]
+verify_jwt = false
